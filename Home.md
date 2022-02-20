@@ -1,10 +1,7 @@
-# Welcome to the NullPointers Home Page1.
-## Team Members:
-### James
-### Steven
-### Diego
+# Welcome to the NullPointers Home Page.
+## Team Members: John, Steven, Diego
 
-## Problem Statement
+## [Problem Statement](https://github.com/diegomorales30/NullPointers/wiki/Problem-Statement)
 ## User Stories
 ## Requirements
 ## Architecture
