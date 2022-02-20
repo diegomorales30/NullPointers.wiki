@@ -2,7 +2,7 @@
 ## Team Members: John, Steven, Diego
 
 ## [Problem Statement](https://github.com/diegomorales30/NullPointers/wiki/Problem-Statement)
-## User Stories
+## [User Stories](https://github.com/diegomorales30/NullPointers/wiki/User-Stories)
 ## Requirements
 ## Architecture
 ## Design Document
